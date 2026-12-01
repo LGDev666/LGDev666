@@ -31,16 +31,18 @@ Minha trajetória foi construída na prática: atendimento, suporte técnico, in
 
 <p>
   <img src="https://skillicons.dev/icons?i=java,js,ts,vue,flutter,dart,kafka,mysql,postgres&perline=9" alt="Stack principal" /><br/>
-  <img src="https://skillicons.dev/icons?i=react,redux,ruby,rails,cs,dotnet,python,html,sass,aws,docker,git&perline=12" alt="Outras tecnologias" />
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,tailwind,vite,redux,rails,cs,dotnet,python,sass&perline=11" alt="Outras tecnologias" /><br/>
+  <img src="https://skillicons.dev/icons?i=gcp,aws,docker,nginx,githubactions,git&perline=6" alt="Cloud e DevOps" />
 </p>
 
 | Área | Tecnologias |
 |---|---|
-| **Back-end** | Java, JSP, microsserviços, Apache Kafka, Ruby on Rails, C# / .NET, APIs REST |
-| **Front-end** | Vue.js, JavaScript, TypeScript, React, Redux, HTML, CSS / SASS |
+| **Back-end** | Java, JSP, microsserviços, Apache Kafka, Node.js / Express, Ruby on Rails, C# / .NET, APIs REST |
+| **Front-end** | Vue.js, React, TypeScript, JavaScript, Tailwind CSS, Vite, Redux, CSS / SASS |
 | **Mobile** | Flutter, React Native |
 | **Dados** | MySQL, PostgreSQL, SQL |
-| **Cloud & DevOps** | AWS, Docker, CI com GitHub |
+| **IA** | Google Gemini / Vertex AI, chatbots e interfaces conversacionais |
+| **Cloud & DevOps** | Google Cloud Run, AWS, Docker, nginx, GitHub Actions (CI/CD) |
 | **Integrações** | Autodesk Platform Services (visualização 3D / BIM) |
 | **Infra** | Windows Server, Active Directory, TCP/IP |
 
@@ -74,16 +76,35 @@ Novas soluções para o PDV com React, React Native, Vue.js e Redux; APIs com Ru
 
 ---
 
-## Projetos pessoais
+## Projetos
+
+### 🩺 HealthIA · Alta Assistida
+[Front-end](https://github.com/FMU-Tech-Inovacao-2026-2/front-end) · [Back-end](https://github.com/FMU-Tech-Inovacao-2026-2/back-end) · Projeto de inovação FMU 2026
+
+Plataforma em que a IA (Google Gemini) organiza o sumário de alta hospitalar em um plano de cuidados para o paciente, **sempre com revisão humana**: cada sugestão traz a citação do trecho original, que o servidor confere antes de permitir a aprovação. O profissional aceita, edita ou reprova item a item e assina um termo de aceite versionado (LGPD), registrado com hash SHA-256. O paciente vê apenas o próprio plano aprovado.
+
+- **Front-end:** React, Vite, TypeScript, Tailwind CSS; modo demonstração 100% no navegador
+- **Back-end:** Node.js, Express, TypeScript, Zod, JWT, trilha de auditoria sem dados clínicos
+- **DevOps:** Docker, nginx com CSP/HSTS, CI/CD no GitHub Actions e deploy no Google Cloud Run com Vertex AI
+
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cloud%20Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+</p>
+
+### Outros projetos
 
 | Projeto | Descrição | Stack |
 |---|---|---|
 | [DS4MTHACK](https://github.com/LGDev666/DS4MTHACK) | Emulador de DualShock 4 que converte mouse e teclado em entrada analógica, com editor visual de macros | `C#` |
-| [cartaz-printer-v2](https://github.com/LGDev666/cartaz-printer-v2) | Geração e impressão de cartazes promocionais para varejo | `Vue` |
-| [cartaz-mobile-v2](https://github.com/LGDev666/cartaz-mobile-v2) | Criação de cartazes direto da loja, versão mobile | `JavaScript` |
+| [Jack-Sparrow-Discord-Bot](https://github.com/LGDev666/Jack-Sparrow-Discord-Bot) | Bot de administração para Discord com painel CLI interativo, controle de acesso por whitelist e logs detalhados | `Node.js` |
 | [FlutterFMU](https://github.com/LGDev666/FlutterFMU) | Aplicativo mobile acadêmico | `Flutter` |
 | [desafio-Techpines](https://github.com/LGDev666/desafio-Techpines) | Desafio técnico full stack | `TypeScript` |
-| [api](https://github.com/LGDev666/api) | API REST para automação de processos | `Python` |
 
 ---
 
@@ -104,7 +125,8 @@ Novas soluções para o PDV com React, React Native, Vue.js e Redux; APIs com Ru
 - 🚀 **Sprint lead** for the mobile apps (working with teams in India) and for a 3D viewer integrated with Autodesk services
 - 🤖 Built the full front-end of **AtenaIA**, an AI chatbot, plus its high-throughput communication middlewares
 - 🔀 Created **Workflow-Viewer**, a BPMN-based workflow visualizer modeled as a finite-state machine
-- 🧰 **Stack:** Java, JSP, Kafka, Vue.js, JavaScript, Flutter, MySQL · also React, Ruby on Rails, PostgreSQL, AWS, Docker, C# / .NET
+- 🩺 **HealthIA** (side project): AI-assisted hospital discharge plans with mandatory human review, source-verified citations and LGPD consent, built with React, Node.js, TypeScript and Gemini, deployed on Google Cloud Run
+- 🧰 **Stack:** Java, JSP, Kafka, Vue.js, Flutter, MySQL · also React, Node.js, TypeScript, Ruby on Rails, PostgreSQL, Google Cloud, AWS, Docker
 
 **Previously:** IT Support Analyst at HospLog (Hospital do Servidor Público) · Full Stack Developer intern at Evolution PDV
 
