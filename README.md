@@ -1,115 +1,87 @@
-# 🧠 Luiz Gustavo – Desenvolvedor Full Stack
+<h1 align="center">Luiz Gustavo Pastori</h1>
 
-**`FullStack Developer`**
+<p align="center">
+  <strong>Desenvolvedor Full Stack</strong> · C# / .NET · TypeScript · React · Node.js · Python<br/>
+  São Paulo, Brasil
+</p>
 
-🎮 Apaixonado por tecnologia, jogos e desenvolvimento. Sempre explorando os limites da criatividade com código.  
-
----
-
-## 🇧🇷 Sobre Mim
-
-Sou Luiz Gustavo, desenvolvedor full stack brasileiro com trajetória desde cedo na tecnologia, começando minha carreira em telemarketing e vendas de eletrônicos, evoluindo para o desenvolvimento de soluções reais no varejo e hoje em ferramentas para jogos e automações avançadas.
-
-- 💼 Atualmente atuando como **Analista de Suporte** no Hospital do Servidor Público.  
-- 🧠 Estudante de **Ciências da Computação** com foco em Desenvolvimento.  
-- 🧪 Criador do **DS4MTHACK**: engenharia de entrada para mouse-analógico com editor de macros e modo stealth.  
-- 🕹️ Desenvolvedor de soluções para a **Evolution PDV** e automações comerciais.  
-- 🔁 Em transição de suporte para programação de forma plena e criativa.
-
-<p align="left">
-  <a href="https://github.com/LGDev666?tab=repositories&sort=stargazers">
-    <img alt="Total de estrelas" title="Total de estrelas GitHub"
-      src="https://custom-icon-badges.demolab.com/github/stars/LGDev666?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas" /> </a>
-  <a href="https://github.com/LGDev666?tab=followers"> 
-    <img alt="Seguidores" 
-      title="Me siga no GitHub" 
-      src="https://custom-icon-badges.demolab.com/github/followers/LGDev666?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white" /> </a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/luiz-gustavo-m-pastori-9ba170309/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:luiz.gustavo.profissional666@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="#-english"><img src="https://img.shields.io/badge/Read%20in-English-555?style=flat-square" alt="English"/></a>
 </p>
 
 ---
 
-## 🛠️ Tecnologias & Ferramentas
+## Sobre
 
-<img align="left" alt="JavaScript" title="JavaScript" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
-<img align="left" alt="TypeScript" title="TypeScript" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" />
-<img align="left" alt="React" title="React" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
-<img align="left" alt="Node.js" title="Node.js" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
-<img align="left" alt="C#" title="C#" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" />
-<img align="left" alt=".NET" title=".NET" width="40px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-plain-wordmark.svg" />
-<img align="left" alt="Python" title="Python" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
-<img align="left" alt="PHP" title="PHP" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" />
-<img align="left" alt="Laravel" title="Laravel" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" />
-<img align="left" alt="PostgreSQL" title="PostgreSQL" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" />
-<img align="left" alt="Docker" title="Docker" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" />
-<br/><br/>
+Desenvolvedor full stack com uma trajetória construída na prática: comecei no atendimento e nas vendas, passei pelo suporte técnico e hoje desenvolvo software para varejo, automação de processos e engenharia de entrada (input) para jogos.
+
+Gosto de pegar um problema operacional real e transformá-lo em um sistema simples de usar, do backend à interface.
+
+- **Atualmente:** Analista de Suporte no Hospital do Servidor Público, em transição para atuação integral em desenvolvimento
+- **Formação:** Ciência da Computação (FMU), com foco em desenvolvimento de software
+- **Interesses:** sistemas para varejo, automação, ferramentas desktop em C#, APIs e integrações
+
+<!-- ✏️ Se tiver uma experiência nova (estágio, freela, cargo), troque a linha "Atualmente" acima por ela. -->
 
 ---
 
-## 🚀 Projetos em Destaque
+## Stack
 
-### 🎯 [DS4MTHACK](https://www.linkedin.com/posts/luiz-gustavo-9ba170309_ds4mthack-inputengineering-gamedevtools-activity-7332133466429362176-GH9X)
-Ferramenta em C# que simula controle analógico com mouse e teclado. Possui editor visual de macros, modo stealth e automações — ideal para acessibilidade, jogos e prototipagem.
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,ts,js,react,vue,nodejs,python,php,laravel,flutter,postgres,docker,git&perline=14" alt="Stack" />
+</p>
 
-### 🛒 Evolution PDV
-- **Cartaz Mobile** – app para geração de cartazes publicitários.  
-- **Cartaz Printer V2** – impressão inteligente de cartazes com layout responsivo.  
-
-### 🧠 FMU – Estudos & Ensino
-- **Tasks** – gestor de tarefas voltado à produtividade no varejo.  
-- **API REST CATNIP** – integrações internas para automação de processos.  
-- **CATNIP E-commerce** – loja virtual completa, feita em projeto acadêmico.  
+| Área | Tecnologias |
+|---|---|
+| **Back-end** | C#, .NET, Node.js, Python, PHP / Laravel, APIs REST |
+| **Front-end** | React, Vue, TypeScript, JavaScript |
+| **Mobile** | Flutter |
+| **Dados & Infra** | PostgreSQL, Docker, Git |
 
 ---
 
-## 📈 Estatísticas GitHub
+## Projetos em destaque
 
-<table align="center" style="width:100%; border-collapse:separate; border-spacing:40px 0; margin-top:20px; margin-bottom:20px;">
-  <tr>
-    <td align="center" style="width:50%;">
-      <img 
-        src="https://github-readme-stats.vercel.app/api?username=LGDev666&show_icons=true&theme=radical&hide_border=true" 
-        alt="Estatísticas do GitHub" 
-        height="220"/>
-    </td>
-    <td align="center" style="width:50%;">
-      <img 
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=LGDev666&layout=compact&theme=radical&hide_border=true" 
-        alt="Linguagens mais usadas" 
-        height="220"/>
-    </td>
-  </tr>
-</table>
+### [DS4MTHACK](https://github.com/LGDev666/DS4MTHACK) · `C#`
+Emulador de controle DualShock 4 que converte mouse e teclado em entrada analógica. Inclui editor visual de macros, modo stealth e automações. Aplicações em acessibilidade, jogos e prototipagem de input.
 
-<p align="center" style="margin-top:30px; margin-bottom:30px;">
-  <img src="https://github-profile-trophy.vercel.app/?username=LGDev666&theme=onedark&margin-w=15&no-frame=true&no-bg=true" alt="Troféus"/>
+### Evolution PDV · Ferramentas para varejo
+- **[Cartaz Printer V2](https://github.com/LGDev666/cartaz-printer-v2)** · `Vue` — geração e impressão de cartazes promocionais com layout responsivo.
+- **[Cartaz Mobile V2](https://github.com/LGDev666/cartaz-mobile-v2)** · `JavaScript` — versão mobile para criação de cartazes direto da loja.
+
+### Outros projetos
+| Projeto | Descrição | Stack |
+|---|---|---|
+| [desafio-Techpines](https://github.com/LGDev666/desafio-Techpines) | Desafio técnico full stack | `TypeScript` |
+| [api](https://github.com/LGDev666/api) | API REST para integração e automação de processos | `Python` |
+| [Tasks](https://github.com/LGDev666/Tasks) | Gerenciador de tarefas (projeto acadêmico FMU) | `JavaScript` |
+| [FlutterFMU](https://github.com/LGDev666/FlutterFMU) | Aplicativo mobile desenvolvido na FMU | `Flutter` |
+| [Jack-Sparrow-Discord-Bot](https://github.com/LGDev666/Jack-Sparrow-Discord-Bot) | Bot para Discord | `JavaScript` |
+
+---
+
+## GitHub
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=LGDev666&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&rank_icon=github" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LGDev666&layout=compact&theme=github_dark&hide_border=true&langs_count=8" alt="Linguagens mais usadas" />
 </p>
 
 ---
 
-## 🌐 Contato
+<h2 id="-english">🇺🇸 English</h2>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Luiz%20Gustavo-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/luiz-gustavo-9ba170309/)  
-[![Email](https://img.shields.io/badge/Email-Enviar-red?style=for-the-badge&logo=gmail)](mailto:luiz.gustavo.profissional666@gmail.com)
+**Full Stack Developer** based in São Paulo, Brazil. My path into software started in customer service and sales, moved through IT support, and today I build software for retail, process automation and game input engineering.
 
----
+- **Currently:** IT Support Analyst at Hospital do Servidor Público, transitioning into a full-time development role
+- **Education:** Computer Science at FMU
+- **Stack:** C# / .NET, TypeScript, React, Vue, Node.js, Python, PHP / Laravel, PostgreSQL, Docker
 
-## 🇺🇸 English Version
+**Featured work**
+- **DS4MTHACK** — C# DualShock 4 emulator that turns mouse and keyboard into analog input, with a visual macro editor
+- **Cartaz Printer & Cartaz Mobile** — promotional poster tools for retail (Evolution PDV)
+- **API / Tasks / FlutterFMU** — REST integrations, task management and mobile apps
 
-### 👋 Welcome!
-
-I'm Luiz Gustavo, a Brazilian Full Stack Developer passionate about tech, automation, and game input engineering. From working in retail to developing smart solutions for games and business processes — I love transforming problems into systems.
-
-#### 🏆 Featured Projects
-- **DS4MTHACK** – advanced game input emulator in C#  
-- **Cartaz Mobile & Cartaz Printer** – retail poster management tools  
-- **Tasks** – productivity-focused task manager  
-- **API** – RESTful integrations for automation  
-
-#### 📊 GitHub Stats
-See above — stats are bilingual 😄  
-
-#### 🔗 Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Luiz%20Gustavo-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/luiz-gustavo-9ba170309/)  
-[![Email](https://img.shields.io/badge/Email-Enviar-red?style=for-the-badge&logo=gmail)](mailto:luiz.gustavo.profissional666@gmail.com)
-
+📫 [LinkedIn](https://www.linkedin.com/in/luiz-gustavo-m-pastori-9ba170309/) · [Email](mailto:luiz.gustavo.profissional666@gmail.com)
